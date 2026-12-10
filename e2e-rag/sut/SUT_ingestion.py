@@ -37,6 +37,9 @@ from engine import VectorDB
 from ingestion.text_splitter import split_into_fixed_passages
 from common.utils import get_device_config, load_url_mapping, get_base_filename
 
+logging.basicConfig(level=logging.INFO)
+log = logging.getLogger("IngestionSUT")
+
 # Import HTML extractor
 try:
     from bs4 import BeautifulSoup
@@ -45,9 +48,6 @@ try:
 except ImportError:
     HAVE_HTML = False
     log.warning("BeautifulSoup not available - HTML processing disabled")
-
-logging.basicConfig(level=logging.INFO)
-log = logging.getLogger("IngestionSUT")
 
 
 class IngestionSUT:

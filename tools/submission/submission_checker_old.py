@@ -271,7 +271,7 @@ MODEL_CONFIG = {
             "deepseek-r1": {"Server": 60000000000},
             "gpt-oss-120b": {"Server": 60000000000},
             "qwen3-vl-235b-a22b": {"Server": 60000000000},
-            "dlrm-v3": {"Server": 60000000000},
+            "dlrm-v3": {"Server": 80000000},
         },
         "min-queries": {
             "resnet": {
@@ -644,7 +644,7 @@ MODEL_CONFIG = {
             "deepseek-r1": {"Server": 60000000000},
             "gpt-oss-120b": {"Server": 60000000000},
             "qwen3-vl-235b-a22b": {"Server": 12000000000},
-            "dlrm-v3": {"Server": 60000000000},
+            "dlrm-v3": {"Server": 80000000},
         },
         "min-queries": {
             "resnet": {
